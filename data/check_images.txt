@@ -1,0 +1,38 @@
+Questions regarding Uploaded Image Classification:
+
+1. Did the three model architectures classify the breed of dog in Dog_01.jpg to be the same breed? If not, report the differences in the classifications.
+
+Answer: 
+Yes. All three model architectures (ResNet, AlexNet, and VGG) classified Dog_01.jpg as the same breed. 
+Each model predicted that the image contains a "golden retriever". 
+There were no differences or inconsistencies among the three models for this image.
+
+
+2. Did each of the three model architectures classify the breed of dog in Dog_01.jpg to be the same breed of dog as that model architecture classified Dog_02.jpg? If not, report the differences in the classifications.
+
+Answer: 
+Yes. Each of the three model architectures classified Dog_02.jpg as the same breed they predicted for Dog_01.jpg. 
+Although Dog_02.jpg is a mirrored or rotated version of Dog_01.jpg, all models consistently identified both images as a "golden retriever". 
+There were no mismatches between Dog_01.jpg and Dog_02.jpg for any of the models.
+
+
+3. Did the three model architectures correctly classify Animal_Name_01.jpg and Object_Name_01.jpg to not be dogs? If not, report the misclassifications.
+
+Answer: 
+Yes. All three model architectures correctly identified that Animal_Name_01.jpg (Panda_01.jpg) and Object_Name_01.jpg (Coffe_Mug_01.jpg) are not dogs.
+- Panda_01.jpg was classified as a “giant panda”.
+- Coffe_Mug_01.jpg was classified as a “cup”.
+None of the models incorrectly labeled these images as dogs, so there were no misclassifications.
+
+
+4. Based upon your answers for questions 1. - 3. above, select the model architecture that you feel did the best at classifying the four uploaded images. Describe why you selected that model architecture as the best on uploaded image classification.
+
+Answer:
+All three models (ResNet, AlexNet, and VGG) performed equally well on the uploaded images. 
+They all:
+- Correctly classified Dog_01.jpg as a golden retriever,
+- Consistently matched Dog_01.jpg and Dog_02.jpg as the same breed,
+- Correctly identified Panda_01.jpg and Coffe_Mug_01.jpg as NOT dogs,
+- Produced no incorrect or inconsistent predictions.
+
+Since each model achieved 100% accuracy on these four images, none of them performed better or worse than the others. They all demonstrated equally strong performance on this specific set of uploaded images.
